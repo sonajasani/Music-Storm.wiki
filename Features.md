@@ -20,17 +20,21 @@ Music Storm is a clone of SoundCloud -  an online audio streaming and music shar
 * Songs will have associated meta-data a songs owner can create/update (title, description, artist, etc).
 * Any user can play songs
 
-## _`4. Likes && Comments`_
+## _`4. Likes`_
 
 * Logged in users will be able to like songs
-* Logged in users will be able to post and edit comments on songs
 
-## _`5. Playlist`_
+## _`5. Comments`_
+
+* Logged in users will be able to post comments on songs
+* Users will be able to edit or delete their own comment/s.
+
+## _`6. Playlist`_
 
 * Users will be able to add songs to their playlists
 * Users will be able to edit their playlists
 
-## _`6. Bonus Features`_
+## _`7. Bonus Features`_
 
 * User Pages
 * Continuous Play
