@@ -2,7 +2,7 @@
 
 
 
-## _`users`_
+## _users_
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -16,7 +16,7 @@
 * index on **email**
 
 
-##songs
+## _songs_
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -32,7 +32,7 @@
 * **user** will have many **songs**
 
 
-##coments
+## _coments_
 
 | column name | data type | details |
 | ------- | --- | --- |
