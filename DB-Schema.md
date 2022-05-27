@@ -2,7 +2,7 @@
 
 
 
-## _users_
+## _`users`_
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -16,7 +16,7 @@
 * index on **email**
 
 
-## _songs_
+## _`songs`_
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -32,7 +32,7 @@
 * **user** will have many **songs**
 
 
-## _coments_
+## _`coments`_
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -42,6 +42,12 @@
 | commenter_id | integer | not null, foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
+
+* index on song_id, commenter_id
+* song_id is a reference to a song
+* commenter_id is a reference to a user
+* user will have many comments
+* comment will belong to user
 
 
 
