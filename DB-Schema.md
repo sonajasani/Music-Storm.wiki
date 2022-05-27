@@ -15,7 +15,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-* index on **`email`**
+* index on **`email`**, **`username`**
 
 
 ## _`songs`_
