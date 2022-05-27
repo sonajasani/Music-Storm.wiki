@@ -13,7 +13,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-* index on **email**
+* index on **`email`**
 
 
 ## _`songs`_
@@ -27,9 +27,9 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-* index on **title**, **artist**
-* **uploader_id** is a refrence to a **user**
-* **user** will have many **songs**
+* index on **`title`**, **`artist`**
+* **`uploader_id`** is a refrence to a **`user`**
+* **`user`** will have many **`songs`**
 
 
 ## _`coments`_
@@ -43,11 +43,29 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-* index on song_id, commenter_id
-* song_id is a reference to a song
-* commenter_id is a reference to a user
-* user will have many comments
-* comment will belong to user
+* index on **`song_id`**, **`commenter_id`**
+* **`song_id`** is a reference to a **`song`**
+* **`commenter_id`** is a reference to a **`user`**
+* **`user`** will have many **`comments`**
+* **`comment`** will belong to **`user`**
+
+
+## _`playlists`_
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| title | string | not null |
+| song_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| created_at | date | not null |
+| updated_at | date | not null |
+
+* index on **`title`**
+* **`song_id`** is a reference to a **`song`**
+* **`user_id`** is a reference to a **`user`**
+* **`playlist`** will belong to a **`user`**
+* **`playlist`** will have many **`songs`**
 
 
 
