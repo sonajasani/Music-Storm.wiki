@@ -23,6 +23,7 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | title | string | not null unique |
+| audio_file | string | not null |
 | image_url | string | allow null |
 | description | string | not null |
 | uploader_id | integer | not null, foreign key |
