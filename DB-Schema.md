@@ -33,7 +33,7 @@
 * **`user`** will have many **`songs`**
 
 
-## _`coments`_
+## _`comments`_
 
 | column name | data type | details |
 | ------- | --- | --- |
