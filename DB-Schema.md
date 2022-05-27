@@ -68,7 +68,19 @@
 * **`playlist`** will have many **`songs`**
 
 
+## _`likes`_
 
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| song_id | integer | not null, foreign key |
+| liker_id | integer | not null, foreign key |
+| created_at | date | not null |
+| updated_at | date | not null |
+
+* index on **`liker_id`**, **`song_id`**
+* **`song_id`** is a reference to a **`song`**
+* **`liker_id`** is a reference to a **`user`**
 
 
 
