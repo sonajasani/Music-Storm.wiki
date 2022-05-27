@@ -23,6 +23,7 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | title | string | not null unique |
+| image_url | string | allow null |
 | description | string | not null |
 | uploader_id | integer | not null, foreign key |
 | artist | string | not null |
