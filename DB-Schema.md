@@ -26,14 +26,13 @@
 | title | string | not null unique |
 | audio_file | string | not null |
 | image_url | string | allow null |
-| description | string | not null |
-| artist_id | string | not null, foreign key |
+| description | text | not null |
+| artist | string | not null |
+| album | string | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
 
-* index on **`title`**, **`artist_id`**
-* **`artist_id`** is a reference to a **`artist`**
-* **`artist`** will have many **`songs`**
+* index on **`title`**,**`artist`**,**`album`**
 
 
 ## _`comments`_
@@ -86,18 +85,6 @@
 * index on **`liker_id`**, **`song_id`**
 * **`song_id`** is a reference to a **`song`**
 * **`liker_id`** is a reference to a **`user`**
-
-## _`artists`_
-
-| column name | data type | details |
-| ------- | --- | --- |
-| id | integer | not null, primary key |
-| name | string | not null |
-| image_url | string | allow null |
-| created_at | date | not null |
-| updated_at | date | not null |
-
-* index on **`name`**
 
 
 
