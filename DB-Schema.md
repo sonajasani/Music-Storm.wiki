@@ -1,7 +1,5 @@
 
 
-![MusicStorm](https://user-images.githubusercontent.com/99559369/170799812-16e070c4-9383-4237-a18b-18a7ebbb4180.png)
-
 
 
 ## _`users`_
@@ -25,8 +23,8 @@
 | id | integer | not null, primary key |
 | title | string | not null unique |
 | audio_file | string | not null |
-| image_url | string | allow null |
-| description | text | not null |
+| imaUrl | string | allow null |
+| genre | text | not null |
 | artist | string | not null |
 | album | string | not null |
 | created_at | date | not null |
