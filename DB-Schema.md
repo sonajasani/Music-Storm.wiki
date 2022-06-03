@@ -51,7 +51,7 @@
 * **`comment`** will belong to **`user`**
 
 
-## _`playlists`_
+## _`SongList`_
 
 | column name | data type | details |
 | ------- | --- | --- |
@@ -65,24 +65,8 @@
 * index on **`title`**
 * **`song_id`** is a reference to a **`song`**
 * **`user_id`** is a reference to a **`user`**
-* **`playlist`** will belong to a **`user`**
-* **`playlist`** will have many **`songs`**
 
 
-## _`likes`_
-
-| column name | data type | details |
-| ------- | --- | --- |
-| id | integer | not null, primary key |
-| liked | boolean | default false |
-| song_id | integer | not null, foreign key |
-| liker_id | integer | not null, foreign key |
-| created_at | date | not null |
-| updated_at | date | not null |
-
-* index on **`liker_id`**, **`song_id`**
-* **`song_id`** is a reference to a **`song`**
-* **`liker_id`** is a reference to a **`user`**
 
 
 
