@@ -27,10 +27,13 @@
 | genre | text | not null |
 | artist | string | not null |
 | album | string | not null |
+| userId | integer | not null, foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
 
-* index on **`title`**,**`artist`**,**`album`**
+* index on **`title`**,**`artist`**,**`album`**,**`userId`**
+* **`song`** will belong to **`user`**
+* **`user`** will have many **`songs`**
 
 
 ## _`comments`_
@@ -50,21 +53,6 @@
 * **`user`** will have many **`comments`**
 * **`comment`** will belong to **`user`**
 
-
-## _`SongList`_
-
-| column name | data type | details |
-| ------- | --- | --- |
-| id | integer | not null, primary key |
-| title | string | not null |
-| song_id | integer | not null, foreign key |
-| user_id | integer | not null, foreign key |
-| created_at | date | not null |
-| updated_at | date | not null |
-
-* index on **`title`**
-* **`song_id`** is a reference to a **`song`**
-* **`user_id`** is a reference to a **`user`**
 
 
 
